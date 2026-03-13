@@ -1,0 +1,15 @@
+{
+  "name": "company-discord-bot",
+  "version": "1.0.0",
+  "description": "Management bot with duty, blacklist, hiring, logs and web panel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "sqlite3": "^5.1.6",
+    "node-cron": "^3.0.3",
+    "express": "^4.19.2"
+  }
+}
